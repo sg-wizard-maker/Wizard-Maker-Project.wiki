@@ -4,7 +4,7 @@ Originally published by Lion Rampant (which later merged with White Wolf), it un
 
 This project focused upon the current edition "Ars Magica, 5th edition", though there may eventually be some support for using earlier editions.
 
-`
+<pre>
 Title:     Ars Magica, Fifth Edition
 Type:      Rulebook
 System:    Ars Magica, 5th Edition
@@ -12,4 +12,4 @@ Author:    Jonathan Tweet, Mark Rein-Hagen
 ISBN:      1-58978-070-1
 Publisher: Atlas Games
 2006 (2004), Hardback, 240 pgs
-`
+</pre>
