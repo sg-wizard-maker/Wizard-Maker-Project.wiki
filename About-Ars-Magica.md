@@ -1,7 +1,8 @@
 Ars Magica is a tabletop RPG centered upon wizards.
 
 Originally published by Lion Rampant (which later merged with White Wolf), it underwent various changes in ownership, and is currently published by Atlas Games.
-    https://www.atlas-games.com/product_tables/AG0205
+
+https://www.atlas-games.com/product_tables/AG0205
 
 This project focused upon the current edition "Ars Magica, 5th edition", though there may eventually be some support for using earlier editions.
 
