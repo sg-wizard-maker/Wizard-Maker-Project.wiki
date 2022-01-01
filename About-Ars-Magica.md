@@ -15,3 +15,4 @@ Publisher: Atlas Games
 2006 (2004), Hardback, 240 pgs
 </pre>
 
+![Front cover of Ars Magica, 5th edition core rulebook](https://github.com/sg-wizard-maker/Wizard-Maker-Project/blob/main/Images_for_Wiki/ArM5_front_cover.scale_50.png)
