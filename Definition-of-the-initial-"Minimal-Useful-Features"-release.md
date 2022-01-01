@@ -1,3 +1,5 @@
+TODO: This needs considerable editing...
+
 Things that must be supported:
 
 - Create, edit, display ArM5 character data
