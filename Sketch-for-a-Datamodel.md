@@ -15,6 +15,7 @@
         + narrative description (String)
         + collection of TraitDelta objects
         + collection of EquipmentDelta objects
+        + (Can Equipment be handled as a special case of Trait?)
         + (more mechanical properties may be added later, but for an MVP,
           I am only interested in the TraitDelta)
 + CharacterSheet object contains
@@ -64,19 +65,34 @@ like
     + Remove trait
     + Add XP
     + Change value (e.g. personality trait)
+    + Change speciality
 
 + Trait
     + XPtraits (note also the accellerated/difficult dichotomy)
         + arts 
         + abilities
+        + Attributes: Score, Speciality (for abilities only), Bonus (e.g. puissant),
+          Effective Score
     + Characteristic
+        + Attributes: Score, Speciality, XP, Aging Points, Child Modifier
     + PersonaltyTrait
+        + Attributes: Score
     + VirtueFlaw
+        + Attributes: Description, Options
+        + should link to traits which are affected
     + Spell
+        + Attributes: Mastery Score, XP, Mastery Options
+        + Derived: Casting Total
     + Reputation
+        + Attributes: Description, Type, Score, (R)XP
     + Confidence
+        + Attributes: Score, Points
     + Warping
+        + Attributes: Score, Points
     + Decreptitude
+        + Attributes: Score, Points
+    + Faith
+        + Attributes: Score, Points
 
 ## Questions
 
